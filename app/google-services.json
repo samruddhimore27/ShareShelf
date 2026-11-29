@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "635053821665",
+    "project_id": "shareshelf-fd34a",
+    "storage_bucket": "shareshelf-fd34a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:635053821665:android:77b3531bdd5fd7a33471a0",
+        "android_client_info": {
+          "package_name": "com.example.shareself"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "635053821665-b0dffg24jdj8cc26vbocbbtb2iont2nn.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.shareself",
+            "certificate_hash": "a8d380c9549f592f3180ed6a265a082051a0aed5"
+          }
+        },
+        {
+          "client_id": "635053821665-l40ft7fupa9cpc2aaejfgeupoaf56v6p.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCLKhuzz_y5NdQ0ynnspAvKGWhrylB_KIc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "635053821665-l40ft7fupa9cpc2aaejfgeupoaf56v6p.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

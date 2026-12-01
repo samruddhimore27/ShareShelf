@@ -50,7 +50,7 @@ class MainActivity : AppCompatActivity() {
 
         // Navigate existing members to the login screen
         binding.tvLogin.setOnClickListener {
-            val intent = Intent(this, LoginActivity::class.java)
+            val intent= Intent(this,LoginActivity::class.java)
             startActivity(intent)
         }
     }

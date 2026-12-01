@@ -92,13 +92,14 @@ object ShareShelfUtils {
         try {
             val encodedMsg = URLEncoder.encode(message, "UTF-8")
             val waIntent = Intent(
-                Intent.ACTION_VIEW,
+                Intent.ACTION_VIEW,//: Requests Android to open a particular link.
                 Uri.parse("https://wa.me/$phoneWithCode?text=$encodedMsg")
             )
             context.startActivity(waIntent)
         } catch (_: Exception) {
             val dialIntent = Intent(Intent.ACTION_DIAL, Uri.parse("tel:$digits"))
             context.startActivity(dialIntent)
+            //ACTION_DIAL asks Android to open the phone dialer.
         }
     }
 }

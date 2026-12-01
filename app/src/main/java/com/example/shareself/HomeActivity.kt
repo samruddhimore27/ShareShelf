@@ -72,7 +72,7 @@ class HomeActivity : AppCompatActivity() {
                 else -> MarketplaceFragment()
             }
             loadFragment(fragment)
-            true
+            true//true because we successfully handled the tab selection.
         }
 
         // Floating Action Button opens the post creation screen
